@@ -2,15 +2,15 @@
 
 #  What we had
 
-The previous version of Sxp allowed to create a contract but this was not complete, the user could therefore have the possibility to add parties to the contract and defenie between each party a clausse.
+The previous version of SXP allowed to create a contract but this was not complete. Nonetheless, the user had the possibility to add parties to the contract and define exchanges clauses between each party.
 
 #  What we did
 
-In the first moment we have tried to choose an adequate design that will represent all the useful information of a contract. we have added some labels to filter displaying of contracts, the user can select category to show, for example, if we click to the "signed contract" all the finalized contracts will be displayed.
+At start, we have tried to choose an adequate design that will represent all the useful informations of a contract. We have added some labels to filter displaying of contracts, the user can select category to show, for example, if we click to the "signed contract" all the finalized contracts will be displayed.
 
-We have made it easier for the user to predefinish certaint modality, which he can modify or delete as he wishes.
+We have made it easier for the user to predefine some modalities, which he can modify or delete as he wants.
 
-We have added the following parameters in the ContratEnity class 
+We have added the following parameters in the ContractEntity class 
 - implementing (string array)
 - termination (string array)
 - exchanges (string array)
