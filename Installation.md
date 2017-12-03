@@ -89,7 +89,7 @@ Download and install latest NodeJS. It includes npm.
 
     npm install electron-packager -g
     cd src/main/js/
-    electron-packager . SXP --platform=windows --arch=x64 --version=1.2.3
+    electron-packager . SXP --platform=win32 --arch=x64 --version=1.7.9
 
 Launch as for other platforms.
 
