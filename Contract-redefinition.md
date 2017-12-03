@@ -33,5 +33,4 @@ We wrote some default modalities in the addContract controller, and exchange mod
 
 #  What can still be done
 
-Some things are improved.
-we used an Array String for the exchange slab, which is not practical because we cut the fields with "#" each time, so a data structure that is adequate for the exchange cliff would be needed.
+We would like to get rid off the string array for the exchanges and use an object array which is more logical and convenient.
