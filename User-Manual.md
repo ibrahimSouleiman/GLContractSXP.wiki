@@ -51,9 +51,11 @@ They will appear in the style of gmail emails.
 
 Before we had the ability to exchange messages with one user at the time. We upgraded the existing messages to accept several users. One only has to choose them from the new message menu.
 
-![](https://image.ibb.co/dcZsL6/Screen_Shot_2017_11_28_at_6_13_32_PM.png)
+![](https://image.ibb.co/n2j6Kb/Contrat_View.png)
 
 # Contract creation
+![](https://image.ibb.co/khTcQG/Add_Contrat1.png)
+![](https://image.ibb.co/gQ5Veb/Add_Contrat2.png)
 
 When creating a contract you must enter all the necessary information
 the creation of a contract, the name of the contract, the parties involved, the defined exchanges, the terms of implementation and the terms of termination.
