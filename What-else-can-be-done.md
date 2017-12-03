@@ -12,7 +12,7 @@ For the future it would be nice, as we said before, to have notifications and re
 The content should be reviewed by an expert in rights.
 
 At the moment, some informations are missing in SXP, like users email address.
-It would have been better if users could add this kind of informations when creating the account and could modify it further.
+It would have been better if users could add this kind of informations when creating the account and could modify it later.
 This will allow us to recover information easily instead of asking the user each time.
 
 ## Miscellaneous
