@@ -36,7 +36,7 @@ The PDF version is the official look of the contract, and is based on the inform
 # Messages and Chats
 
 
-![Contract's Chat](https://image.ibb.co/dw3f7m/Screen_Shot_2017_11_28_at_6_19_53_PM.png)
+![Contract's Chat](https://image.ibb.co/n2j6Kb/Contrat_View.png)
 
 We introduced the possibility for a given user to start a chat from the contract with all the member. One has only to click on forum and send a message that will be visible from the Message menu. 
 
@@ -51,7 +51,7 @@ They will appear in the style of gmail emails.
 
 Before we had the ability to exchange messages with one user at the time. We upgraded the existing messages to accept several users. One only has to choose them from the new message menu.
 
-![](https://image.ibb.co/n2j6Kb/Contrat_View.png)
+![](https://image.ibb.co/dcZsL6/Screen_Shot_2017_11_28_at_6_13_32_PM.png)
 
 # Contract creation
 ![](https://image.ibb.co/khTcQG/Add_Contrat1.png)
